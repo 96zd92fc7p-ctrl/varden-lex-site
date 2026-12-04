@@ -79,11 +79,43 @@ section{padding:82px 0}.section-title{font:clamp(32px,4vw,48px)/1.15 Georgia,ser
 </div></section>
 <section id="contacts"><div class="wrap cols">
 <div><div class="eyebrow">Связаться с нами</div><h2 class="section-title">Начните с разговора</h2><p class="section-intro">Кратко опишите ситуацию по телефону. После первичного обсуждения определим, какие документы нужны для правовой оценки.</p></div>
-<div><div class="contactbox"><div class="eyebrow">Телефон</div><a class="phone" href="tel:+79601574050">8 (960) 157-40-50</a><p style="color:var(--muted)">Липецк</p><a class="btn" href="tel:+79601574050">Позвонить</a><p class="note">Информация на сайте носит общий характер и не является юридическим заключением. Объём и условия оказания услуг согласуются индивидуально.</p></div><form class="feedback" action="https://formsubmit.co/89601574050@mail.ru" method="POST"><h3>Заказать звонок</h3><p>Оставьте контакты. Заявка поступит на электронную почту.</p><input type="hidden" name="_subject" value="Новая заявка с сайта ВАРДЕН"><input type="hidden" name="_template" value="table"><input type="text" name="_honey" style="display:none"><label for="fb-name">Ваше имя</label><input id="fb-name" name="Имя" autocomplete="name" required placeholder="Как к вам обращаться"><label for="fb-phone">Телефон</label><input id="fb-phone" name="Телефон" type="tel" autocomplete="tel" required placeholder="+7 ___ ___-__-__"><label for="fb-time">Удобное время для звонка</label><input id="fb-time" name="Удобное время для звонка" placeholder="Например, сегодня после 18:00"><label for="fb-message">Кратко опишите вопрос (необязательно)</label><textarea id="fb-message" name="Краткое описание вопроса" placeholder="Без паспортных и банковских данных"></textarea><button class="btn" type="submit">Отправить заявку</button><p class="note">Нажимая кнопку, вы направляете указанные данные для связи по вашему обращению. Не указывайте паспортные данные, номера банковских карт и другие чувствительные сведения.</p></form></div>
+<div><div class="contactbox"><div class="eyebrow">Телефон</div><a class="phone" href="tel:+79601574050">8 (960) 157-40-50</a><p style="color:var(--muted)">Липецк</p><a class="btn" href="tel:+79601574050">Позвонить</a><p class="note">Информация на сайте носит общий характер и не является юридическим заключением. Объём и условия оказания услуг согласуются индивидуально.</p></div><form class="feedback" id="feedback-form" action="https://formsubmit.co/ajax/89601574050@mail.ru" method="POST"><h3>Заказать звонок</h3><p>Оставьте контакты. Заявка поступит на электронную почту.</p><input type="hidden" name="_subject" value="Новая заявка с сайта ВАРДЕН"><input type="hidden" name="_template" value="table"><input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none"><label for="fb-name">Ваше имя</label><input id="fb-name" name="Имя" autocomplete="name" required placeholder="Как к вам обращаться"><label for="fb-phone">Телефон</label><input id="fb-phone" name="Телефон" type="tel" autocomplete="tel" required placeholder="+7 ___ ___-__-__"><label for="fb-time">Удобное время для звонка</label><input id="fb-time" name="Удобное время для звонка" placeholder="Например, сегодня после 18:00"><label for="fb-message">Кратко опишите вопрос (необязательно)</label><textarea id="fb-message" name="Краткое описание вопроса" placeholder="Без паспортных и банковских данных"></textarea><button class="btn" type="submit">Отправить заявку</button><p class="note" id="form-status" role="status" aria-live="polite">Нажимая кнопку, вы направляете указанные данные для связи по вашему обращению. Не указывайте паспортные данные, номера банковских карт и другие чувствительные сведения.</p></form></div>
 </div></section>
 </main>
 <footer><div class="wrap foot"><span>© <span id="year">2026</span> ВАРДЕН. Юридическая практика.</span><span>Липецк · Закон. Принцип. Доверие.</span></div></footer>
 <a class="back-to-top" href="#" aria-label="Вернуться в начало сайта" title="Наверх">↑</a>
 
 <a class="max-float" href="https://max.ru/u/f9LHodD0cOLnu-KqeLeHfV_vl50XSljONTsF7HJpSjT7-B1AekQGfZzh5cU" target="_blank" rel="noopener" aria-label="Написать юристу в MAX" title="Написать юристу в MAX"><svg viewBox="0 0 100 100" role="img" aria-hidden="true"><defs><linearGradient id="max-gradient" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#20c5ec"/><stop offset=".48" stop-color="#245bff"/><stop offset="1" stop-color="#9226df"/></linearGradient></defs><rect x="1" y="1" width="98" height="98" rx="23" fill="url(#max-gradient)"/><path fill="#fff" fill-rule="evenodd" d="M50 12C28.5 12 12 28.1 12 49.2c0 11.1 4.7 21.1 12.8 28.1l1.5 12.2c.2 2 2.5 3 4.1 1.8l11.5-8.4c2.6.6 5.3.9 8.1.9 21.5 0 38-16.1 38-37.2S71.5 12 50 12Zm0 13.3c14.1 0 24.7 10.1 24.7 23.9S64.1 73.1 50 73.1c-5.1 0-9.8-1.4-13.6-4.1l-6.1 4.4-1-8.1c-3.8-4.1-5.9-9.7-5.9-16.1 0-13.8 10.6-23.9 26.6-23.9Z"/></svg></a>
+<script>
+(function(){
+const form=document.getElementById("feedback-form");
+if(!form)return;
+const button=form.querySelector('button[type="submit"]');
+const status=document.getElementById("form-status");
+const defaultButtonText=button.textContent;
+form.addEventListener("submit",async function(event){
+event.preventDefault();
+if(!form.reportValidity())return;
+button.disabled=true;
+button.textContent="Отправляем…";
+status.textContent="Отправляем заявку. Не закрывайте страницу.";
+try{
+const payload=Object.fromEntries(new FormData(form).entries());
+const response=await fetch(form.action,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(payload),signal:AbortSignal.timeout(15000)});
+let result={};
+try{result=await response.json()}catch(_){}
+if(!response.ok||result.success===false||result.success==="false"){
+throw new Error(result.message||result.error||"Сервис не принял заявку. Попробуйте ещё раз или позвоните нам.");
+}
+status.textContent="Заявка отправлена. Спасибо! Мы свяжемся с вами.";
+form.reset();
+}catch(error){
+status.textContent=error.name==="TimeoutError"?"Сервис не ответил за 15 секунд. Попробуйте ещё раз или позвоните по телефону 8 (960) 157-40-50.":(error.message||"Не удалось отправить заявку. Позвоните по телефону 8 (960) 157-40-50.");
+}finally{
+button.disabled=false;
+button.textContent=defaultButtonText;
+}
+});
+})();
+</script>
 </body></html>
